@@ -1,4 +1,4 @@
-This wiki is about trying to decide on what our data shapes should be and think about how to enact them in Firebase.
+This wiki is about trying to decide on what our data shapes should be and to think about how to enact them in Firebase.
 
 Sara and I, based on Steve's comments on it, see these two possibilities:
 
