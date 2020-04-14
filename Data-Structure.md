@@ -70,3 +70,4 @@ This is a collection of `Users`. Each `User` has a token field and a sub-collect
 }
 
 ```
+[Firebase data model](https://firebase.google.com/docs/firestore/data-model)
