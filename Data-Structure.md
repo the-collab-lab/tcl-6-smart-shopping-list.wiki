@@ -1,0 +1,72 @@
+This wiki is about trying to decide on what our data shapes should be and think about how to enact them in Firebase.
+
+Sara and I, based on Steve's comments on it, see these two possibilities:
+
+This is a collection of items. Each item has a field that is the token of the user who saved it to their list.
+```
+[
+  {
+    "name": "blah",
+    "next_purchase": "soon",
+    "last_purchase": "some date string/object",
+    "user_token": "ahsdfihwaefwe"
+  },
+  {
+    "name": "blah",
+    "next_purchase": "soon",
+    "last_purchase": "some date string/object",
+    "user_token": "ahsdfihwaefwe"
+  },
+  {
+    "name": "blah",
+    "next_purchase": "soon",
+    "last_purchase": "some date string/object",
+    "user_token": "ahsdfihwaefwe"
+  },
+  {
+    "name": "blah",
+    "next_purchase": "soon",
+    "last_purchase": "some date string/object",
+    "user_token": "ahsdfihwaefwe"
+  }
+]
+
+```
+
+This is a collection of `Users`. Each `User` has a token field and a sub-collection, `shopping_list`, which is a collection of items.
+```
+{
+  "users": [
+    {
+      "user": "ahsdfihwaefwe",
+      "shopping_list": []
+    },
+    {
+      "user": "ahsdfihwaefwe",
+      "shopping_list": [
+        {
+          "name": "blah",
+          "next_purchase": "soon",
+          "last_purchase": "some date string/object"
+        },
+        {
+          "name": "blah",
+          "next_purchase": "soon",
+          "last_purchase": "some date string/object"
+        },
+        {
+          "name": "blah",
+          "next_purchase": "soon",
+          "last_purchase": "some date string/object"
+        },
+        {
+          "name": "blah",
+          "next_purchase": "soon",
+          "last_purchase": "some date string/object"
+        }
+      ]
+    }
+  ]
+}
+
+```
