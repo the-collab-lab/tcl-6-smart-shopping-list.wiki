@@ -33,6 +33,58 @@ This is a collection of items. Each item has a field that is the token of the us
 
 ```
 
+This is a collection of users, each with a collection of items.
+```
+[
+  "user_token": [
+    {
+      "name": "blah",
+      "next_purchase": 7,
+      "last_purchase": "some date string/object"
+    },
+    {
+      "name": "blah",
+      "next_purchase": 30,
+      "last_purchase": "some date string/object"
+    },
+    {
+      "name": "blah",
+      "next_purchase": 14,
+      "last_purchase": "some date string/object"
+    },
+    {
+      "name": "blah",
+      "next_purchase": 7,
+      "last_purchase": "some date string/object"
+    }
+  ],
+  "user_token": [
+    {
+      "name": "blah",
+      "next_purchase": 7,
+      "last_purchase": "some date string/object"
+    },
+    {
+      "name": "blah",
+      "next_purchase": 30,
+      "last_purchase": "some date string/object"
+    },
+    {
+      "name": "blah",
+      "next_purchase": 14,
+      "last_purchase": "some date string/object"
+    },
+    {
+      "name": "blah",
+      "next_purchase": 7,
+      "last_purchase": "some date string/object"
+    }
+  ]
+]
+
+```
+
+
 This is a collection of `Users`. Each `User` has a token field and a sub-collection, `shopping_list`, which is a collection of items.
 ```
 {
